@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculation Result</title>
+    <link rel="stylesheet" href="js/js/css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Rainwater Result and Recommendation</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="calculator.html">Calculator</a>
+        <a href="methods.html">Methods</a>
+        <a href="awareness.html">Awareness</a>
+        <a href="result.html">Results</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="content">
+    <h2>Your Estimated Collection</h2>
+
+    <h3 id="waterResult">Calculate your result first.</h3>
+
+    <h2>Recommendations</h2>
+
+    <ul>
+        <li>Consider a rooftop rainwater collection system.</li>
+        <li>Choose a suitable storage tank.</li>
+        <li>Use proper filtration before storage.</li>
+        <li>Consider groundwater recharge where suitable.</li>
+    </ul>
+
+    <p>
+        Note: The estimate is not a guarantee of actual water
+        availability. Site conditions should be checked before installation.
+    </p>
+
+    <a href="calculator.html" class="btn">Calculate Again</a>
+</section>
+
+<script>
+const water = localStorage.getItem("rainwaterResult");
+
+if (water) {
+    document.getElementById("waterResult").textContent =
+        Number(water).toLocaleString("en-IN") + " litres per year";
+}
+</script>
+
+</body>
+</html>
